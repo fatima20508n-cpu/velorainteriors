@@ -1,0 +1,3484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velora Interiors | Premium Wood Craftsmanship & Modern Interiors Karachi</title>
+  <meta name="description" content="Transform your space with Karachi's trusted interior experts. Over 30 years of wood craftsmanship legacy by Haji Younus. Custom doors, modern kitchens, luxury TV lounges, and bedroom interiors.">
+  <meta name="keywords" content="Velora Interiors, Velora Interiors Karachi, Haji Younus, wood craftsmanship, solid wood doors, custom doors Karachi, modern kitchen designs Karachi, modular kitchen Karachi, luxury TV lounge console, master bedroom wardrobe, home renovation Karachi, Liaquatabad Sindhi Hotel, Pakistan interior designer">
+  <link rel="canonical" href="https://velorainteriors.github.io/">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://velorainteriors.github.io/">
+  <meta property="og:title" content="Velora Interiors | Premium Wood Craftsmanship & Modern Interiors Karachi">
+  <meta property="og:description" content="Transform your space with Karachi's trusted interior experts. Over 30 years of wood craftsmanship legacy by Haji Younus. Custom doors, modern kitchens, luxury TV lounges, and bedroom interiors.">
+  <meta property="og:image" content="./assets/luxury_door.webp">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://velorainteriors.github.io/">
+  <meta property="twitter:title" content="Velora Interiors | Premium Wood Craftsmanship & Modern Interiors Karachi">
+  <meta property="twitter:description" content="Transform your space with Karachi's trusted interior experts. Over 30 years of wood craftsmanship legacy by Haji Younus. Custom doors, modern kitchens, luxury TV lounges, and bedroom interiors.">
+  <meta property="twitter:image" content="./assets/luxury_door.webp">
+  
+  <!-- Premium Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <style>
+    /* ----------------------------------------------------
+       DESIGN SYSTEM & CSS VARIABLES
+       ---------------------------------------------------- */
+    :root {
+      --color-cream: #F9F6F1;
+      --color-charcoal: #1E1610;
+      --color-gold: #C9A96E;
+      --color-brown: #8B6E4E;
+      
+      --color-cream-rgb: 249, 246, 241;
+      --color-charcoal-rgb: 30, 22, 16;
+      --color-gold-rgb: 201, 169, 110;
+      
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-sans: 'Outfit', 'Inter', -apple-system, sans-serif;
+      
+      --transition-slow: all 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+      --transition-medium: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      --transition-fast: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      
+      --container-width: 1280px;
+    }
+
+    /* Reset & Base Styles */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--color-cream);
+      color: var(--color-charcoal);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      overflow-x: hidden;
+    }
+
+    /* Typography */
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    p {
+      line-height: 1.7;
+      font-weight: 300;
+      color: rgba(30, 22, 16, 0.8);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition-fast);
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Container Utility */
+    .container {
+      width: 100%;
+      max-width: var(--container-width);
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* Button System */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      font-family: var(--font-sans);
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      padding: 1rem 2rem;
+      border-radius: 0;
+      border: 1px solid transparent;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: var(--transition-medium);
+    }
+
+    .btn::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.25) 50%,
+        rgba(255, 255, 255, 0) 100%
+      );
+      transform: skewX(-25deg);
+      transition: none;
+    }
+
+    .btn:hover::before {
+      left: 150%;
+      transition: all 0.8s ease-in-out;
+    }
+
+    .btn-gold {
+      background-color: var(--color-gold);
+      color: var(--color-cream);
+      border-color: var(--color-gold);
+    }
+
+    .btn-gold:hover {
+      background-color: transparent;
+      color: var(--color-gold);
+      box-shadow: 0 0 20px rgba(201, 169, 110, 0.4);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--color-charcoal);
+      border-color: var(--color-charcoal);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--color-charcoal);
+      color: var(--color-cream);
+    }
+
+    .btn-outline-gold {
+      background-color: transparent;
+      color: var(--color-gold);
+      border-color: var(--color-gold);
+    }
+
+    .btn-outline-gold:hover {
+      background-color: var(--color-gold);
+      color: var(--color-cream);
+      box-shadow: 0 0 15px rgba(201, 169, 110, 0.3);
+    }
+
+    /* ----------------------------------------------------
+       SCROLL-TRIGGERED ENTRANCE ANIMATIONS
+       ---------------------------------------------------- */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: var(--transition-slow);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: 0.15s; }
+    .reveal-delay-2 { transition-delay: 0.3s; }
+    .reveal-delay-3 { transition-delay: 0.45s; }
+
+    /* ----------------------------------------------------
+       NAVIGATION BAR
+       ---------------------------------------------------- */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      transition: var(--transition-medium);
+      border-bottom: 1px solid rgba(201, 169, 110, 0.1);
+    }
+
+    header.transparent {
+      background-color: transparent;
+      backdrop-filter: blur(0px);
+    }
+
+    header.solid {
+      background-color: rgba(30, 22, 16, 0.95);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+      border-bottom: 1px solid rgba(201, 169, 110, 0.2);
+    }
+
+    header.solid .logo-text,
+    header.solid .nav-link {
+      color: var(--color-cream);
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 90px;
+      transition: var(--transition-medium);
+    }
+
+    header.solid .nav-container {
+      height: 75px;
+    }
+
+    /* Logo Styling */
+    .logo-link {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .logo-emblem {
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--color-gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: rgba(249, 246, 241, 0.1);
+      margin-bottom: 4px;
+      transition: var(--transition-medium);
+    }
+
+    header.solid .logo-emblem {
+      background-color: rgba(30, 22, 16, 0.2);
+    }
+
+    .logo-emblem svg {
+      width: 24px;
+      height: 24px;
+      fill: none;
+      stroke: var(--color-gold);
+      stroke-width: 1.5;
+    }
+
+    .logo-text {
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      font-weight: 500;
+      color: var(--color-charcoal);
+    }
+
+    .logo-text span {
+      font-family: var(--font-serif);
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      text-transform: capitalize;
+      font-weight: 600;
+      display: block;
+      margin-top: -2px;
+    }
+
+    /* Desktop Navigation Links */
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 2.2rem;
+    }
+
+    .nav-link {
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 400;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--color-charcoal);
+      position: relative;
+      padding: 0.5rem 0;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      width: 0;
+      height: 1px;
+      background-color: var(--color-gold);
+      transition: var(--transition-fast);
+      transform: translateX(-50%);
+    }
+
+    .nav-link:hover {
+      color: var(--color-gold) !important;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    /* Hamburger Menu Button */
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0.5rem;
+      z-index: 1100;
+    }
+
+    .hamburger-line {
+      display: block;
+      width: 25px;
+      height: 2px;
+      margin: 5px 0;
+      background-color: var(--color-gold);
+      transition: var(--transition-medium);
+    }
+
+    /* Active Hamburger State */
+    .hamburger.active .hamburger-line:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+    .hamburger.active .hamburger-line:nth-child(2) {
+      opacity: 0;
+    }
+    .hamburger.active .hamburger-line:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* Mobile Overlay Menu */
+    .mobile-nav-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: var(--color-charcoal);
+      z-index: 1050;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+      transform: translateY(-100%);
+      transition: var(--transition-slow);
+    }
+
+    .mobile-nav-overlay.active {
+      transform: translateY(0);
+    }
+
+    .mobile-nav-link {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      color: var(--color-cream);
+      letter-spacing: 0.05em;
+    }
+
+    .mobile-nav-link:hover {
+      color: var(--color-gold);
+    }
+
+    /* ----------------------------------------------------
+       SECTION 1 — HERO SECTION
+       ---------------------------------------------------- */
+    #hero {
+      position: relative;
+      width: 100%;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 120px;
+      background-color: var(--color-cream);
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      align-items: center;
+      gap: 3rem;
+      position: relative;
+      z-index: 10;
+    }
+
+    .hero-content {
+      position: relative;
+    }
+
+    .hero-badge-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 1rem;
+      border: 1px solid rgba(201, 169, 110, 0.3);
+      background-color: rgba(249, 246, 241, 0.6);
+      backdrop-filter: blur(5px);
+      font-size: 0.75rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--color-brown);
+    }
+
+    .hero-badge svg {
+      width: 14px;
+      height: 14px;
+      stroke: var(--color-gold);
+    }
+
+    .hero-title {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      color: var(--color-charcoal);
+      margin-bottom: 1.5rem;
+      line-height: 1.15;
+    }
+
+    .hero-title span {
+      color: var(--color-gold);
+      font-style: italic;
+    }
+
+    .hero-description {
+      font-size: 1.15rem;
+      margin-bottom: 2.5rem;
+      max-width: 580px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    /* 3D Floating Objects Canvas & Parallax Overlay */
+    .hero-visuals {
+      position: relative;
+      height: 550px;
+      width: 100%;
+    }
+
+    #hero-canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .floating-card {
+      position: absolute;
+      background-color: rgba(255, 255, 255, 0.45);
+      border: 1px solid rgba(201, 169, 110, 0.2);
+      backdrop-filter: blur(10px);
+      padding: 1.25rem;
+      border-radius: 0;
+      z-index: 2;
+      box-shadow: 0 10px 30px rgba(30, 22, 16, 0.05);
+      transition: transform 0.15s ease-out;
+      width: 160px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .floating-card svg {
+      width: 50px;
+      height: 50px;
+      stroke: var(--color-brown);
+      stroke-width: 1.2;
+      fill: none;
+    }
+
+    .floating-card h4 {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--color-charcoal);
+    }
+
+    /* Specific Placements of Floating Objects */
+    .f-swing { top: 10%; left: 10%; }
+    .f-cabinet { top: 45%; left: 5%; }
+    .f-lamp { top: 5%; right: 10%; }
+    .f-pampas { top: 65%; right: 5%; }
+    .f-organizer { top: 38%; left: 55%; }
+
+    /* Decor circle elements on Hero */
+    .hero-circle {
+      position: absolute;
+      border: 1px dashed rgba(201, 169, 110, 0.2);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .circle-lg {
+      width: 500px;
+      height: 500px;
+      top: 5%;
+      right: -5%;
+      animation: rotateSlow 40s linear infinite;
+    }
+    .circle-sm {
+      width: 300px;
+      height: 300px;
+      bottom: -10%;
+      left: -10%;
+      animation: rotateSlowReverse 30s linear infinite;
+    }
+
+    @keyframes rotateSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes rotateSlowReverse {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(-360deg); }
+    }
+
+    /* ----------------------------------------------------
+       SECTION 2 — ABOUT / OUR STORY
+       ---------------------------------------------------- */
+    #about {
+      padding: 140px 0;
+      background-color: var(--color-cream);
+      position: relative;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      align-items: center;
+      gap: 5rem;
+    }
+
+    .about-tagline {
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--color-gold);
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    .about-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom: 2rem;
+    }
+
+    .about-text p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    /* Stats Grid */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    .stat-card {
+      border-left: 2px solid var(--color-gold);
+      padding-left: 1.5rem;
+    }
+
+    .stat-number {
+      font-family: var(--font-serif);
+      font-size: 3rem;
+      font-weight: 700;
+      color: var(--color-gold);
+      line-height: 1;
+      margin-bottom: 0.25rem;
+      display: inline-block;
+    }
+
+    .stat-label {
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 500;
+      color: rgba(30, 22, 16, 0.7);
+    }
+
+    /* About Image Frame */
+    .about-visual {
+      position: relative;
+    }
+
+    .about-image-wrapper {
+      position: relative;
+      border: 1px solid var(--color-gold);
+      padding: 1.5rem;
+      background-color: var(--color-cream);
+    }
+
+    .about-image-wrapper img {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      filter: grayscale(15%) sepia(10%);
+      transition: var(--transition-slow);
+    }
+
+    .about-image-wrapper:hover img {
+      filter: grayscale(0%) sepia(0%);
+      transform: scale(1.02);
+    }
+
+    .about-visual::after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border: 1px solid rgba(139, 110, 78, 0.3);
+      top: -15px;
+      left: 15px;
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    /* ----------------------------------------------------
+       SECTION 3 — DOOR COLLECTION
+       ---------------------------------------------------- */
+    #doors {
+      padding: 140px 0;
+      background-color: var(--color-cream);
+      border-top: 1px solid rgba(201, 169, 110, 0.15);
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 5rem;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .section-subtitle {
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.25em;
+      color: var(--color-gold);
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      color: var(--color-charcoal);
+      margin-bottom: 1.25rem;
+    }
+
+    .section-desc {
+      font-size: 1.05rem;
+      color: rgba(30, 22, 16, 0.7);
+    }
+
+    /* Door Cards Grid */
+    .door-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 2rem;
+      margin-bottom: 5rem;
+    }
+
+    .door-card {
+      background-color: rgba(255, 255, 255, 0.3);
+      border: 1px solid rgba(201, 169, 110, 0.15);
+      padding: 2.5rem 2rem;
+      text-align: center;
+      transition: var(--transition-medium);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .door-card:hover {
+      transform: translateY(-10px);
+      border-color: var(--color-gold);
+      box-shadow: 0 15px 40px rgba(201, 169, 110, 0.15);
+      background-color: #ffffff;
+    }
+
+    .door-icon-wrapper {
+      width: 70px;
+      height: 120px;
+      border: 1px solid rgba(201, 169, 110, 0.3);
+      margin-bottom: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition-medium);
+      position: relative;
+      overflow: hidden;
+      background-color: rgba(249, 246, 241, 0.5);
+    }
+
+    .door-card:hover .door-icon-wrapper {
+      border-color: var(--color-gold);
+      background-color: var(--color-cream);
+    }
+
+    .door-icon-svg {
+      width: 100%;
+      height: 100%;
+      padding: 10px;
+    }
+
+    .door-icon-svg rect,
+    .door-icon-svg path,
+    .door-icon-svg line {
+      stroke: var(--color-brown);
+      stroke-width: 1.5;
+      fill: none;
+      transition: var(--transition-medium);
+    }
+
+    .door-card:hover .door-icon-svg rect,
+    .door-card:hover .door-icon-svg path,
+    .door-card:hover .door-icon-svg line {
+      stroke: var(--color-gold);
+    }
+
+    .door-title {
+      font-size: 1.4rem;
+      margin-bottom: 1rem;
+      color: var(--color-charcoal);
+    }
+
+    .door-desc {
+      font-size: 0.95rem;
+      color: rgba(30, 22, 16, 0.7);
+      margin-bottom: 1.5rem;
+      flex-grow: 1;
+    }
+
+    .door-wood-badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--color-gold);
+      border: 1px solid rgba(201, 169, 110, 0.3);
+      padding: 0.3rem 0.8rem;
+    }
+
+    /* Design Code Showcase Slider */
+    .marquee-showcase-container {
+      margin-top: 6rem;
+      overflow: hidden;
+      width: 100%;
+      position: relative;
+      padding: 2rem 0;
+      border-top: 1px solid rgba(201, 169, 110, 0.15);
+      border-bottom: 1px solid rgba(201, 169, 110, 0.15);
+    }
+
+    .marquee-showcase-container::before,
+    .marquee-showcase-container::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      width: 150px;
+      height: 100%;
+      z-index: 5;
+      pointer-events: none;
+    }
+
+    .marquee-showcase-container::before {
+      left: 0;
+      background: linear-gradient(90deg, var(--color-cream) 0%, rgba(249, 246, 241, 0) 100%);
+    }
+
+    .marquee-showcase-container::after {
+      right: 0;
+      background: linear-gradient(270deg, var(--color-cream) 0%, rgba(249, 246, 241, 0) 100%);
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 45s linear infinite;
+    }
+
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .code-card {
+      width: 140px;
+      margin: 0 1.25rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      transition: var(--transition-medium);
+      cursor: pointer;
+    }
+
+    .code-card:hover {
+      transform: scale(1.08);
+    }
+
+    .code-door-preview {
+      width: 80px;
+      height: 140px;
+      border: 1px solid rgba(139, 110, 78, 0.25);
+      background-color: #ffffff;
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition-medium);
+    }
+
+    .code-card:hover .code-door-preview {
+      border-color: var(--color-gold);
+      box-shadow: 0 10px 25px rgba(201, 169, 110, 0.15);
+    }
+
+    .code-door-preview svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .code-door-preview svg * {
+      stroke: var(--color-brown);
+      stroke-width: 1;
+      fill: none;
+    }
+
+    .code-card:hover .code-door-preview svg * {
+      stroke: var(--color-gold);
+    }
+
+    .code-number {
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: var(--color-charcoal);
+    }
+
+    .doors-footer {
+      text-align: center;
+      margin-top: 4rem;
+    }
+
+    /* ----------------------------------------------------
+       SECTION 4 — INTERIOR SERVICES (DARK CHARCOAL BG)
+       ---------------------------------------------------- */
+    #interiors {
+      padding: 140px 0;
+      background-color: var(--color-charcoal);
+      color: var(--color-cream);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #interiors .section-subtitle {
+      color: var(--color-gold);
+    }
+
+    #interiors .section-title {
+      color: var(--color-cream);
+    }
+
+    #interiors .section-desc {
+      color: rgba(249, 246, 241, 0.7);
+    }
+
+    .interiors-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2.5rem;
+      margin-bottom: 5rem;
+    }
+
+    .interior-card {
+      background-color: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(201, 169, 110, 0.1);
+      padding: 3rem 2.2rem;
+      transition: var(--transition-medium);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .interior-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background-color: var(--color-gold);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: var(--transition-medium);
+    }
+
+    .interior-card:hover {
+      background-color: rgba(255, 255, 255, 0.04);
+      transform: translateY(-8px);
+      border-color: rgba(201, 169, 110, 0.4);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    .interior-card:hover::after {
+      transform: scaleX(1);
+    }
+
+    .interior-icon {
+      font-size: 2.2rem;
+      margin-bottom: 1.5rem;
+      display: inline-block;
+    }
+
+    .interior-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: var(--color-cream);
+    }
+
+    .interior-card p {
+      color: rgba(249, 246, 241, 0.75);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+      flex-grow: 1;
+    }
+
+    /* Gold Badge Strip below cards */
+    .interior-badge-strip {
+      background: linear-gradient(90deg, rgba(201, 169, 110, 0.15) 0%, rgba(201, 169, 110, 0.05) 50%, rgba(201, 169, 110, 0.15) 100%);
+      border: 1px solid rgba(201, 169, 110, 0.25);
+      padding: 1.5rem 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      align-items: center;
+      gap: 1.5rem;
+      text-align: center;
+    }
+
+    .interior-badge-item {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      font-weight: 500;
+      color: var(--color-gold);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .interior-badge-item::before {
+      content: '◆';
+      color: var(--color-gold);
+      font-size: 0.6rem;
+    }
+
+    .interior-badge-item:first-child::before {
+      display: none;
+    }
+
+    /* Ambient decor shapes */
+    .decor-glow {
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(201, 169, 110, 0.06) 0%, rgba(0, 0, 0, 0) 70%);
+      top: -10%;
+      right: -10%;
+      pointer-events: none;
+    }
+
+    /* ----------------------------------------------------
+       PORTFOLIO GRID SECTION
+       ---------------------------------------------------- */
+    #portfolio {
+      padding: 140px 0;
+      background-color: var(--color-cream);
+      border-top: 1px solid rgba(201, 169, 110, 0.15);
+    }
+
+    .portfolio-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-bottom: 4rem;
+      flex-wrap: wrap;
+    }
+
+    .portfolio-tab-btn {
+      background: none;
+      border: 1px solid rgba(30, 22, 16, 0.15);
+      padding: 0.75rem 1.75rem;
+      font-family: var(--font-sans);
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      font-weight: 500;
+      cursor: pointer;
+      transition: var(--transition-fast);
+    }
+
+    .portfolio-tab-btn:hover, .portfolio-tab-btn.active {
+      border-color: var(--color-gold);
+      color: var(--color-gold);
+      background-color: rgba(201, 169, 110, 0.04);
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .portfolio-grid-item {
+      position: relative;
+      overflow: hidden;
+      height: 340px;
+      border: 1px solid rgba(201, 169, 110, 0.15);
+      background-color: #ffffff;
+      cursor: pointer;
+      transition: var(--transition-medium);
+    }
+
+    .portfolio-grid-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: var(--transition-slow);
+    }
+
+    .portfolio-grid-item:hover img {
+      transform: scale(1.06);
+    }
+
+    .portfolio-grid-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(30, 22, 16, 0.88);
+      opacity: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 1.5rem;
+      text-align: center;
+      transition: var(--transition-medium);
+      z-index: 2;
+    }
+
+    .portfolio-grid-item:hover .portfolio-grid-overlay {
+      opacity: 1;
+    }
+
+    .portfolio-grid-overlay h4 {
+      font-size: 1.35rem;
+      font-family: var(--font-serif);
+      color: var(--color-cream);
+    }
+
+    .portfolio-grid-overlay p {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--color-gold);
+      font-weight: 500;
+    }
+
+    .portfolio-grid-overlay svg {
+      width: 24px;
+      height: 24px;
+      stroke: var(--color-cream);
+      stroke-width: 1.5;
+      margin-top: 0.5rem;
+    }
+
+    /* ----------------------------------------------------
+       SECTION 5 — PREMIUM WOOD SELECTION
+       ---------------------------------------------------- */
+    #materials {
+      padding: 140px 0;
+      background-color: var(--color-cream);
+    }
+
+    .materials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 2.5rem;
+      margin-bottom: 4rem;
+    }
+
+    .material-card {
+      background-color: rgba(30, 22, 16, 0.02);
+      border: 1px solid rgba(139, 110, 78, 0.15);
+      padding: 3rem 2rem;
+      position: relative;
+      overflow: hidden;
+      transition: var(--transition-medium);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 250px;
+    }
+
+    .material-card:hover {
+      border-color: var(--color-gold);
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(30, 22, 16, 0.05);
+      background-color: rgba(255, 255, 255, 0.5);
+    }
+
+    /* Grain Pattern Background Layer inside wood card */
+    .material-grain-bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.03;
+      pointer-events: none;
+      z-index: 1;
+      transition: var(--transition-medium);
+    }
+
+    .material-card:hover .material-grain-bg {
+      opacity: 0.06;
+    }
+
+    .material-header {
+      position: relative;
+      z-index: 2;
+      margin-bottom: 2rem;
+    }
+
+    .material-title {
+      font-size: 1.8rem;
+      margin-bottom: 0.5rem;
+      color: var(--color-charcoal);
+    }
+
+    .material-origin {
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--color-gold);
+      font-weight: 600;
+    }
+
+    .material-desc {
+      position: relative;
+      z-index: 2;
+      font-size: 0.95rem;
+      color: rgba(30, 22, 16, 0.8);
+      margin-bottom: 1.5rem;
+    }
+
+    .material-footer {
+      position: relative;
+      z-index: 2;
+      border-top: 1px solid rgba(30, 22, 16, 0.08);
+      padding-top: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .material-grade {
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--color-brown);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .material-note {
+      text-align: center;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-style: italic;
+      color: var(--color-brown);
+    }
+
+    /* ----------------------------------------------------
+       SECTION 6 — WHY CHOOSE US
+       ---------------------------------------------------- */
+    #why-choose-us {
+      padding: 140px 0;
+      background-color: var(--color-cream);
+      border-top: 1px solid rgba(201, 169, 110, 0.15);
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 3rem;
+    }
+
+    .pillar-item {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .pillar-icon-outer {
+      width: 90px;
+      height: 90px;
+      border: 1px solid rgba(201, 169, 110, 0.2);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.75rem;
+      background-color: rgba(255, 255, 255, 0.3);
+      position: relative;
+      transition: var(--transition-medium);
+    }
+
+    .pillar-icon-inner {
+      width: 70px;
+      height: 70px;
+      border: 1px solid var(--color-gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: rgba(255, 255, 255, 0.6);
+      transition: var(--transition-medium);
+    }
+
+    .pillar-icon-inner svg {
+      width: 30px;
+      height: 30px;
+      stroke: var(--color-gold);
+      stroke-width: 1.5;
+      fill: none;
+      transition: var(--transition-medium);
+    }
+
+    .pillar-item:hover .pillar-icon-outer {
+      transform: scale(1.05);
+      border-color: var(--color-gold);
+      box-shadow: 0 10px 20px rgba(201, 169, 110, 0.15);
+    }
+
+    .pillar-item:hover .pillar-icon-inner {
+      background-color: var(--color-gold);
+    }
+
+    .pillar-item:hover .pillar-icon-inner svg {
+      stroke: var(--color-cream);
+      transform: scale(1.1);
+    }
+
+    .pillar-title {
+      font-size: 1.25rem;
+      margin-bottom: 0.75rem;
+      color: var(--color-charcoal);
+    }
+
+    .pillar-desc {
+      font-size: 0.9rem;
+      color: rgba(30, 22, 16, 0.7);
+      max-width: 250px;
+    }
+
+    /* ----------------------------------------------------
+       SECTION 7 — INSTAGRAM FEED STRIP
+       ---------------------------------------------------- */
+    #instagram-strip {
+      padding: 100px 0;
+      background-color: var(--color-cream);
+      border-top: 1px solid rgba(201, 169, 110, 0.15);
+      overflow: hidden;
+    }
+
+    .insta-marquee-container {
+      overflow: hidden;
+      width: 100%;
+      position: relative;
+      padding: 1rem 0 3rem;
+    }
+
+    .insta-marquee-container::before,
+    .insta-marquee-container::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      width: 150px;
+      height: 100%;
+      z-index: 5;
+      pointer-events: none;
+    }
+
+    .insta-marquee-container::before {
+      left: 0;
+      background: linear-gradient(90deg, var(--color-cream) 0%, rgba(249, 246, 241, 0) 100%);
+    }
+
+    .insta-marquee-container::after {
+      right: 0;
+      background: linear-gradient(270deg, var(--color-cream) 0%, rgba(249, 246, 241, 0) 100%);
+    }
+
+    .insta-marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 38s linear infinite;
+    }
+
+    .insta-marquee-track:hover {
+      animation-play-state: paused;
+    }
+
+    .insta-tile {
+      width: 240px;
+      height: 240px;
+      margin: 0 1rem;
+      border: 1px solid rgba(201, 169, 110, 0.15);
+      background-color: #ffffff;
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .insta-tile-svg {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, #F9F6F1 0%, #EFEBE4 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition-slow);
+    }
+
+    .insta-tile-svg svg {
+      width: 60px;
+      height: 60px;
+      stroke: var(--color-gold);
+      stroke-width: 1;
+      fill: none;
+      transition: var(--transition-medium);
+    }
+
+    .insta-tile:hover .insta-tile-svg {
+      transform: scale(1.08);
+      background: linear-gradient(135deg, #EFEBE4 0%, #DED9CF 100%);
+    }
+
+    .insta-tile:hover .insta-tile-svg svg {
+      transform: scale(1.15);
+      stroke: var(--color-brown);
+    }
+
+    .insta-tile-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(30, 22, 16, 0.85);
+      opacity: 0;
+      transition: var(--transition-medium);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 0.5rem;
+      z-index: 2;
+    }
+
+    .insta-tile:hover .insta-tile-overlay {
+      opacity: 1;
+    }
+
+    .insta-tile-overlay svg {
+      width: 28px;
+      height: 28px;
+      stroke: var(--color-gold);
+      stroke-width: 1.5;
+    }
+
+    .insta-tile-overlay span {
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--color-cream);
+      font-weight: 500;
+    }
+
+    .insta-cta-box {
+      text-align: center;
+      margin-top: 2rem;
+    }
+
+    .insta-handle-link {
+      font-family: var(--font-serif);
+      font-size: 2.2rem;
+      font-weight: 600;
+      color: var(--color-charcoal);
+      display: block;
+      margin-bottom: 1.5rem;
+      transition: var(--transition-fast);
+    }
+
+    .insta-handle-link:hover {
+      color: var(--color-gold);
+    }
+
+    /* ----------------------------------------------------
+       SECTION 8 — CONTACT / CTA BANNER
+       ---------------------------------------------------- */
+    #contact {
+      padding: 120px 0;
+      background-color: var(--color-charcoal);
+      color: var(--color-cream);
+      position: relative;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(201, 169, 110, 0.15);
+    }
+
+    .contact-ambient-gradient {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 800px;
+      height: 800px;
+      background: radial-gradient(circle, rgba(201, 169, 110, 0.08) 0%, rgba(30, 22, 16, 0) 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .contact-wrapper {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .contact-title {
+      font-size: clamp(2.5rem, 5vw, 3.5rem);
+      margin-bottom: 1.5rem;
+    }
+
+    .contact-desc {
+      font-size: 1.15rem;
+      color: rgba(249, 246, 241, 0.8);
+      margin-bottom: 3.5rem;
+    }
+
+    .contact-address {
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      font-style: italic;
+      color: var(--color-gold);
+      margin-bottom: 3.5rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      cursor: pointer;
+      transition: var(--transition-fast);
+      padding: 0.5rem 1rem;
+      border: 1px dashed rgba(201, 169, 110, 0.2);
+    }
+
+    .contact-address:hover {
+      color: var(--color-cream);
+      background-color: rgba(201, 169, 110, 0.1);
+      border-color: var(--color-gold);
+      box-shadow: 0 0 15px rgba(201, 169, 110, 0.2);
+    }
+
+    .contact-address svg {
+      width: 20px;
+      height: 20px;
+      stroke: var(--color-gold);
+    }
+
+    .contact-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .contact-btn {
+      min-width: 220px;
+      padding: 1.25rem 2rem;
+    }
+
+    /* ----------------------------------------------------
+       FOOTER
+       ---------------------------------------------------- */
+    footer {
+      background-color: var(--color-charcoal);
+      color: var(--color-cream);
+      padding: 90px 0 40px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      position: relative;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 4rem;
+      margin-bottom: 5rem;
+    }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .footer-logo-emblem {
+      width: 46px;
+      height: 46px;
+      border: 1px solid var(--color-gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: rgba(249, 246, 241, 0.05);
+    }
+
+    .footer-logo-emblem svg {
+      width: 24px;
+      height: 24px;
+      stroke: var(--color-gold);
+      stroke-width: 1.5;
+      fill: none;
+    }
+
+    .footer-logo-text {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      font-weight: 500;
+      color: var(--color-cream);
+    }
+
+    .footer-logo-text span {
+      font-family: var(--font-serif);
+      font-size: 0.95rem;
+      letter-spacing: 0.1em;
+      text-transform: capitalize;
+      font-weight: 600;
+      display: block;
+      margin-top: -2px;
+    }
+
+    .footer-tagline {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.05rem;
+      color: rgba(249, 246, 241, 0.7);
+      line-height: 1.6;
+      max-width: 320px;
+    }
+
+    .footer-title {
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.25em;
+      color: var(--color-gold);
+      margin-bottom: 2rem;
+      position: relative;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .footer-link {
+      font-size: 0.9rem;
+      color: rgba(249, 246, 241, 0.7);
+      transition: var(--transition-fast);
+    }
+
+    .footer-link:hover {
+      color: var(--color-gold);
+      padding-left: 5px;
+    }
+
+    .footer-social-list {
+      display: flex;
+      gap: 1.25rem;
+      margin-top: 1rem;
+    }
+
+    .footer-social-icon {
+      width: 44px;
+      height: 44px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition-medium);
+      color: rgba(249, 246, 241, 0.7);
+    }
+
+    .footer-social-icon svg {
+      width: 18px;
+      height: 18px;
+      stroke-width: 1.5;
+    }
+
+    .footer-social-icon:hover {
+      border-color: var(--color-gold);
+      color: var(--color-gold);
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(201, 169, 110, 0.2);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding-top: 2.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .footer-copyright {
+      font-size: 0.8rem;
+      color: rgba(249, 246, 241, 0.5);
+    }
+
+    .footer-bottom-accent {
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, rgba(201, 169, 110, 0) 0%, var(--color-gold) 50%, rgba(201, 169, 110, 0) 100%);
+      margin-top: 2rem;
+    }
+
+    /* ----------------------------------------------------
+       MODAL VIEWERS
+       ---------------------------------------------------- */
+    .modal {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: rgba(30, 22, 16, 0.96);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      padding: 1.5rem;
+    }
+
+    .modal.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-content {
+      background-color: var(--color-cream);
+      border: 1px solid var(--color-gold);
+      width: 100%;
+      max-width: 950px;
+      max-height: 90vh;
+      overflow-y: auto;
+      position: relative;
+      padding: 3rem 2rem 2rem;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 1rem;
+      right: 1.5rem;
+      font-size: 2rem;
+      background: none;
+      border: none;
+      color: var(--color-charcoal);
+      cursor: pointer;
+      transition: var(--transition-fast);
+      z-index: 10;
+    }
+
+    .modal-close:hover {
+      color: var(--color-gold);
+    }
+
+    /* PDF Catalog Viewer Layout */
+    .catalog-title {
+      font-size: 1.6rem;
+      font-family: var(--font-serif);
+      margin-bottom: 0.5rem;
+      border-bottom: 1px solid rgba(30, 22, 16, 0.1);
+      padding-bottom: 0.5rem;
+      color: var(--color-charcoal);
+    }
+
+    .catalog-viewer-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin: 1.5rem 0;
+    }
+
+    .catalog-image-frame {
+      flex-grow: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 52vh;
+      background-color: rgba(30, 22, 16, 0.03);
+      border: 1px dashed rgba(201, 169, 110, 0.3);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .catalog-image-frame img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .viewer-nav-btn {
+      background-color: var(--color-gold);
+      color: var(--color-cream);
+      border: none;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      font-size: 1.5rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition-fast);
+    }
+
+    .viewer-nav-btn:hover {
+      background-color: var(--color-charcoal);
+      box-shadow: 0 0 10px rgba(201, 169, 110, 0.4);
+    }
+
+    .catalog-info-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.5rem;
+      border-bottom: 1px solid rgba(30, 22, 16, 0.08);
+      padding-bottom: 1rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .catalog-page-indicator {
+      font-family: var(--font-sans);
+      font-weight: 500;
+      color: var(--color-brown);
+    }
+
+    .catalog-thumbnails-container {
+      display: flex;
+      gap: 0.75rem;
+      overflow-x: auto;
+      padding: 0.5rem 0;
+      border-top: 1px solid rgba(30, 22, 16, 0.08);
+    }
+
+    .catalog-thumb {
+      width: 50px;
+      height: 75px;
+      object-fit: cover;
+      border: 1px solid rgba(30, 22, 16, 0.15);
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: var(--transition-fast);
+      opacity: 0.5;
+    }
+
+    .catalog-thumb:hover, .catalog-thumb.active {
+      opacity: 1;
+      border-color: var(--color-gold);
+      box-shadow: 0 0 5px rgba(201, 169, 110, 0.4);
+    }
+
+    /* Portfolio details modal */
+    .portfolio-modal-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 3rem;
+      align-items: center;
+      margin-top: 1rem;
+    }
+
+    .portfolio-modal-image-frame {
+      height: 52vh;
+      overflow: hidden;
+      border: 1px solid var(--color-gold);
+      background-color: #ffffff;
+    }
+
+    .portfolio-modal-image-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .portfolio-modal-details {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .portfolio-modal-details h3 {
+      font-size: 2rem;
+      color: var(--color-charcoal);
+      margin-bottom: 1rem;
+    }
+
+    .portfolio-modal-details p {
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+      color: rgba(30, 22, 16, 0.85);
+    }
+
+    .portfolio-modal-features {
+      margin-bottom: 2rem;
+    }
+
+    .portfolio-modal-features li {
+      font-size: 0.95rem;
+      margin-bottom: 0.6rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 300;
+      color: rgba(30, 22, 16, 0.8);
+    }
+
+    .portfolio-modal-features li::before {
+      content: '✔';
+      color: var(--color-gold);
+      font-weight: 600;
+    }
+
+    /* ----------------------------------------------------
+       RESPONSIVE MEDIA QUERIES
+       ---------------------------------------------------- */
+    @media (max-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 4rem;
+        text-align: center;
+      }
+
+      .hero-badge-strip {
+        justify-content: center;
+      }
+
+      .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-ctas {
+        justify-content: center;
+      }
+
+      .hero-visuals {
+        height: 480px;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 4.5rem;
+      }
+
+      .about-visual {
+        order: -1;
+        max-width: 600px;
+        margin: 0 auto;
+        width: 100%;
+      }
+
+      .about-image-wrapper img {
+        height: 380px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+      }
+
+      .portfolio-modal-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .portfolio-modal-image-frame {
+        height: 35vh;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-menu,
+      .nav-actions .btn {
+        display: none;
+      }
+
+      .hamburger {
+        display: block;
+      }
+
+      .nav-container {
+        height: 75px;
+      }
+
+      .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .floating-card {
+        width: 130px;
+        padding: 0.75rem;
+      }
+
+      .floating-card svg {
+        width: 38px;
+        height: 38px;
+      }
+
+      .floating-card h4 {
+        font-size: 0.7rem;
+      }
+
+      .f-swing { top: 5%; left: 5%; }
+      .f-cabinet { top: 40%; left: 0%; }
+      .f-lamp { top: 0%; right: 5%; }
+      .f-pampas { top: 70%; right: 0%; }
+      .f-organizer { top: 38%; left: 50%; }
+
+      .catalog-viewer-container {
+        gap: 0.5rem;
+      }
+
+      .viewer-nav-btn {
+        width: 38px;
+        height: 38px;
+        font-size: 1.15rem;
+      }
+
+      .catalog-image-frame {
+        height: 40vh;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-ctas .btn {
+        width: 100%;
+      }
+
+      .contact-buttons .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ----------------------------------------------------
+       NAVIGATION BAR
+       ---------------------------------------------------- -->
+  <header id="main-header" class="transparent">
+    <div class="container nav-container">
+      <!-- Logo -->
+      <a href="#hero" class="logo-link">
+        <div class="logo-emblem">
+          <svg viewBox="0 0 24 24">
+            <!-- Vase illustration -->
+            <path d="M12,18 C10,18 9,15 9,13 C9,11 11,8 12,8 C13,8 15,11 15,13 C15,15 14,18 12,18 Z" />
+            <!-- Lamp illustration -->
+            <path d="M10,8 L14,8 L13,4 L11,4 Z" />
+            <!-- Plant sprig from vase -->
+            <path d="M12,8 Q12,5 14,3" />
+            <path d="M12,7 Q11,5 9,4" />
+          </svg>
+        </div>
+        <div class="logo-text">Velora <span>Interiors</span></div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="nav-menu">
+        <a href="#hero" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">Our Story</a>
+        <a href="#doors" class="nav-link">Door Collection</a>
+        <a href="#interiors" class="nav-link">Interiors</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Right Side CTA -->
+      <div class="nav-actions">
+        <a href="https://www.instagram.com/velora.interiors.pk?igsh=MW84Y2NncmN5Nno5Mg==" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold" style="padding: 0.6rem 1.2rem; font-size: 0.75rem;">
+          <i data-lucide="instagram" style="width: 16px; height: 16px;"></i> Instagram
+        </a>
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle Navigation Menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Menu -->
+  <div class="mobile-nav-overlay" id="mobile-nav">
+    <a href="#hero" class="mobile-nav-link">Home</a>
+    <a href="#about" class="mobile-nav-link">Our Story</a>
+    <a href="#doors" class="mobile-nav-link">Door Collection</a>
+    <a href="#interiors" class="mobile-nav-link">Interiors</a>
+    <a href="#portfolio" class="mobile-nav-link">Portfolio</a>
+    <a href="#contact" class="mobile-nav-link">Contact</a>
+    <a href="https://www.instagram.com/velora.interiors.pk?igsh=MW84Y2NncmN5Nno5Mg==" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold" style="margin-top: 1.5rem;">
+      <i data-lucide="instagram"></i> Follow @velora.interiors.pk
+    </a>
+  </div>
+
+
+  <!-- ----------------------------------------------------
+       SECTION 1 — HERO
+       ---------------------------------------------------- -->
+  <section id="hero">
+    <!-- Decorative background vector circles -->
+    <div class="hero-circle circle-lg"></div>
+    <div class="hero-circle circle-sm"></div>
+
+    <div class="container hero-grid">
+      <!-- Left Hero Text -->
+      <div class="hero-content reveal">
+        <div class="hero-badge-strip">
+          <div class="hero-badge">
+            <i data-lucide="clock"></i> Est. 1990
+          </div>
+          <div class="hero-badge">
+            <i data-lucide="hammer"></i> Custom Crafted
+          </div>
+          <div class="hero-badge">
+            <i data-lucide="shield-check"></i> Karachi's Trusted Name
+          </div>
+        </div>
+        <h1 class="hero-title">Transform Your Space with Karachi's <span>Interior Experts</span></h1>
+        <p class="hero-description">We don't just design rooms — we create lifestyles. Premium wood craftsmanship, modern interiors, and custom doors delivered across Karachi.</p>
+        <div class="hero-ctas">
+          <a href="https://wa.me/923147440903?text=Hello%2C%20I%20would%20like%20to%20request%20a%20bespoke%20quote%20for%20my%20interior%20project." target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+            <i data-lucide="message-square"></i> Request a Bespoke Quote
+          </a>
+          <a href="#portfolio" class="btn btn-outline">
+            View Our Work <i data-lucide="arrow-down" style="width: 16px; height: 16px;"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Floating 3D Parallax Visuals & Connection Canvas -->
+      <div class="hero-visuals">
+        <canvas id="hero-canvas"></canvas>
+        
+        <!-- Wooden Swing Card -->
+        <div class="floating-card f-swing" data-parallax-x="0.06" data-parallax-y="-0.08">
+          <svg viewBox="0 0 64 64">
+            <line x1="20" y1="5" x2="20" y2="45" />
+            <line x1="44" y1="5" x2="44" y2="45" />
+            <rect x="12" y="45" width="40" height="4" rx="1" />
+            <!-- Boho details -->
+            <circle cx="20" cy="20" r="1.5" style="fill: var(--color-gold); stroke: none;" />
+            <circle cx="44" cy="20" r="1.5" style="fill: var(--color-gold); stroke: none;" />
+            <circle cx="20" cy="32" r="1.5" style="fill: var(--color-gold); stroke: none;" />
+            <circle cx="44" cy="32" r="1.5" style="fill: var(--color-gold); stroke: none;" />
+          </svg>
+          <h4>Wooden Swing</h4>
+        </div>
+
+        <!-- Custom Cabinet Card -->
+        <div class="floating-card f-cabinet" data-parallax-x="-0.05" data-parallax-y="0.07">
+          <svg viewBox="0 0 64 64">
+            <rect x="16" y="10" width="32" height="44" rx="1" />
+            <line x1="32" y1="10" x2="32" y2="54" />
+            <line x1="16" y1="32" x2="48" y2="32" />
+            <circle cx="28" cy="28" r="1.5" style="fill: var(--color-gold); stroke: none;" />
+            <circle cx="36" cy="28" r="1.5" style="fill: var(--color-gold); stroke: none;" />
+            <circle cx="28" cy="36" r="1.5" style="fill: var(--color-gold); stroke: none;" />
+            <circle cx="36" cy="36" r="1.5" style="fill: var(--color-gold); stroke: none;" />
+          </svg>
+          <h4>Bespoke Cabinet</h4>
+        </div>
+
+        <!-- Minimal Lamp Card -->
+        <div class="floating-card f-lamp" data-parallax-x="0.08" data-parallax-y="-0.04">
+          <svg viewBox="0 0 64 64">
+            <path d="M22,35 L42,35 L37,20 L27,20 Z" />
+            <line x1="32" y1="35" x2="32" y2="55" />
+            <rect x="24" y="55" width="16" height="3" />
+            <circle cx="32" cy="15" r="2" style="fill: var(--color-gold); stroke: none;" />
+          </svg>
+          <h4>Designer Lamp</h4>
+        </div>
+
+        <!-- Pampas Grass Vase Card -->
+        <div class="floating-card f-pampas" data-parallax-x="-0.07" data-parallax-y="-0.06">
+          <svg viewBox="0 0 64 64">
+            <path d="M26,42 Q26,36 29,32 Q32,28 32,22 Q32,28 35,32 Q38,36 38,42 Z" />
+            <rect x="29" y="42" width="6" height="12" />
+            <!-- Leaves/grass feathers -->
+            <path d="M32,22 Q32,12 36,8" />
+            <path d="M32,20 Q30,14 26,10" />
+            <path d="M32,18 Q34,10 39,12" />
+          </svg>
+          <h4>Pampas Grass</h4>
+        </div>
+
+        <!-- Desk Organizer Card -->
+        <div class="floating-card f-organizer" data-parallax-x="0.04" data-parallax-y="0.06">
+          <svg viewBox="0 0 64 64">
+            <rect x="12" y="24" width="40" height="28" rx="1" />
+            <line x1="25" y1="24" x2="25" y2="52" />
+            <line x1="39" y1="24" x2="39" y2="52" />
+            <rect x="16" y="32" width="6" height="12" style="fill: rgba(201, 169, 110, 0.2);" />
+            <rect x="29" y="36" width="6" height="8" style="fill: rgba(201, 169, 110, 0.2);" />
+            <circle cx="45" cy="38" r="2" />
+          </svg>
+          <h4>Bespoke Joinery</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ----------------------------------------------------
+       SECTION 2 — ABOUT / OUR STORY
+       ---------------------------------------------------- -->
+  <section id="about">
+    <div class="container about-grid">
+      <!-- Left Narrative and Stats -->
+      <div class="about-content reveal">
+        <span class="about-tagline">30+ Years of Craftsmanship</span>
+        <h2 class="about-title">A Legacy Built in Wood</h2>
+        <div class="about-text">
+          <p>Founded by Haji Younus in 1990, Velora Interiors was born from over 30 years of master wood craftsmanship and a relentless pursuit of fine detailing. In 2001, we established ourselves as premier door and window specialists, earning the trust of homeowners and developers across Karachi.</p>
+          <p>Today, the next generation steps forward to combine this deep heritage of joinery with modern interior design solutions. From custom doors to complete bespoke kitchens, bedrooms, TV lounges, and executive office cabins, we turn raw timber into visual poetry.</p>
+        </div>
+        
+        <!-- Stats -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-number" data-target="30">0</span><span class="stat-number">+</span>
+            <div class="stat-label">Years of Mastery</div>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="500">0</span><span class="stat-number">+</span>
+            <div class="stat-label">Projects Completed</div>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="4">0</span>
+            <div class="stat-label">Premium Wood Types</div>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="1">0</span>
+            <div class="stat-label">Uncompromising Promise</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Real Workshop Visual (Using High-Res Wood Workshop Visual) -->
+      <div class="about-visual reveal">
+        <div class="about-image-wrapper">
+          <img src="./assets/wood_workshop.webp" alt="Velora Interiors Carpentry Workshop - Solid Wood Craftsmanship Legacy" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ----------------------------------------------------
+       SECTION 3 — DOOR COLLECTION
+       ---------------------------------------------------- -->
+  <section id="doors">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Premium Door Specialists</span>
+        <h2 class="section-title">Our Door Collection</h2>
+        <p class="section-desc">Over 60 signature design codes. Every wood type. Click on any door card below to view the official catalog and select your choice.</p>
+      </div>
+
+      <!-- Door Types Grid -->
+      <div class="door-grid">
+        <!-- Pasting Doors -->
+        <div class="door-card reveal reveal-delay-1" onclick="openCatalogAtPage(3)">
+          <div class="door-icon-wrapper">
+            <svg class="door-icon-svg" viewBox="0 0 60 110">
+              <rect x="5" y="5" width="50" height="100" />
+              <circle cx="47" cy="55" r="1.5" />
+              <line x1="12" y1="15" x2="48" y2="15" />
+              <line x1="12" y1="30" x2="48" y2="30" />
+              <line x1="12" y1="45" x2="48" y2="45" />
+              <line x1="12" y1="60" x2="48" y2="60" />
+              <line x1="12" y1="75" x2="48" y2="75" />
+              <line x1="12" y1="90" x2="48" y2="90" />
+            </svg>
+          </div>
+          <h3 class="door-title">Pasting Doors</h3>
+          <p class="door-desc">Featuring a smooth premium veneer finish and highly durable structural core. Click to view designs in the catalog.</p>
+          <span class="door-wood-badge">Veneer / MDF</span>
+        </div>
+
+        <!-- Panel Doors -->
+        <div class="door-card reveal reveal-delay-2" onclick="openCatalogAtPage(12)">
+          <div class="door-icon-wrapper">
+            <svg class="door-icon-svg" viewBox="0 0 60 110">
+              <rect x="5" y="5" width="50" height="100" />
+              <circle cx="47" cy="55" r="1.5" />
+              <rect x="12" y="12" width="16" height="24" />
+              <rect x="32" y="12" width="16" height="24" />
+              <rect x="12" y="42" width="16" height="24" />
+              <rect x="32" y="42" width="16" height="24" />
+              <rect x="12" y="72" width="16" height="24" />
+              <rect x="32" y="72" width="16" height="24" />
+            </svg>
+          </div>
+          <h3 class="door-title">Panel Doors</h3>
+          <p class="door-desc">Classic luxury designs crafted with solid framing and deep profiles. Click to view designs in the catalog.</p>
+          <span class="door-wood-badge">Solid Wood / Ash / Oak</span>
+        </div>
+
+        <!-- Laminate Doors -->
+        <div class="door-card reveal reveal-delay-3" onclick="openCatalogAtPage(20)">
+          <div class="door-icon-wrapper">
+            <svg class="door-icon-svg" viewBox="0 0 60 110">
+              <rect x="5" y="5" width="50" height="100" />
+              <circle cx="47" cy="55" r="1.5" />
+              <line x1="10" y1="20" x2="50" y2="20" />
+              <line x1="10" y1="25" x2="50" y2="25" />
+              <line x1="25" y1="25" x2="25" y2="85" />
+              <line x1="10" y1="85" x2="50" y2="85" />
+              <line x1="10" y1="90" x2="50" y2="90" />
+            </svg>
+          </div>
+          <h3 class="door-title">Laminate Doors</h3>
+          <p class="door-desc">Scratch-resistant sheets, modern wood textures, and zero-maintenance. Click to view designs in the catalog.</p>
+          <span class="door-wood-badge">HPL Laminate</span>
+        </div>
+
+        <!-- MDF / Skin Doors -->
+        <div class="door-card reveal" onclick="openCatalogAtPage(35)">
+          <div class="door-icon-wrapper">
+            <svg class="door-icon-svg" viewBox="0 0 60 110">
+              <rect x="5" y="5" width="50" height="100" />
+              <circle cx="47" cy="55" r="1.5" />
+              <rect x="12" y="15" width="36" height="35" />
+              <rect x="12" y="60" width="36" height="35" />
+            </svg>
+          </div>
+          <h3 class="door-title">MDF / Skin Doors</h3>
+          <p class="door-desc">Uniform quality, modern molded designs, and highly budget-friendly interior solutions. Click to view designs in the catalog.</p>
+          <span class="door-wood-badge">MDF Molded Skin</span>
+        </div>
+      </div>
+
+      <!-- Luxury Door Image showcase context banner -->
+      <div class="reveal" style="position: relative; overflow: hidden; margin-top: 4rem; border: 1px solid var(--color-gold); padding: 1.5rem; background: var(--color-cream); max-width: 100%;">
+        <div style="display: grid; grid-template-columns: 1fr 1.2fr; gap: 3rem; align-items: center;">
+          <div style="position: relative; z-index: 2;">
+            <h4 style="font-family: var(--font-serif); font-size: 1.8rem; margin-bottom: 1rem; color: var(--color-charcoal);">The Signature Catalog</h4>
+            <p style="font-size: 0.95rem; margin-bottom: 1.5rem; line-height: 1.6;">Our doors are crafted from seasoned, chemically treated woods to ensure resistance to warping, moisture, and termite damage. Browse our complete 41-page catalog directly on our website.</p>
+            <button onclick="openCatalogAtPage(1)" class="btn btn-outline-gold">
+              Open PDF Catalog <i data-lucide="book-open" style="width: 16px; height: 16px;"></i>
+            </button>
+          </div>
+          <div style="overflow: hidden; max-height: 320px; cursor: pointer;" onclick="openCatalogAtPage(1)">
+            <img src="./assets/luxury_door.webp" alt="Velora Interiors Luxury Wooden Door Entrance - Karachi Solid Wood Doors" style="width: 100%; object-fit: cover; object-position: center; transition: var(--transition-slow); filter: sepia(5%);" loading="lazy">
+          </div>
+        </div>
+      </div>
+
+      <!-- Design Code Showcase Ribbon -->
+      <div class="reveal">
+        <h4 style="font-family: var(--font-sans); text-align: center; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.25em; color: var(--color-brown); margin-top: 5rem; margin-bottom: -4rem;">Browse Design Code Outline Catalog (Click to View)</h4>
+        
+        <div class="marquee-showcase-container">
+          <div class="marquee-track" id="marquee-track-doors">
+            <!-- Items generated in JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="doors-footer reveal">
+        <button onclick="openCatalogAtPage(1)" class="btn btn-gold">
+          <i data-lucide="book-open"></i> Browse Complete PDF Catalog
+        </button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ----------------------------------------------------
+       SECTION 4 — INTERIOR SERVICES (DARK CHARCOAL BG)
+       ---------------------------------------------------- -->
+  <section id="interiors">
+    <div class="decor-glow"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Complete Joinery & Design</span>
+        <h2 class="section-title">Complete Interior Solutions</h2>
+        <p class="section-desc">We combine luxury aesthetics with smart utility. We don't just do doors — our expertise spans full kitchens, TV lounges, wardrobes, and executive offices. Click any card to see project details and real photos.</p>
+      </div>
+
+      <!-- Feature Cards -->
+      <div class="interiors-grid">
+        <!-- Modern Kitchens -->
+        <div class="interior-card reveal reveal-delay-1" onclick="openPortfolioModal('UV High-Gloss Modern Kitchen')">
+          <span class="interior-icon">🍳</span>
+          <h3>Modern Kitchens</h3>
+          <p>Sleek, luxury spaces built with premium water-resistant sheet structures, UV-lacquered cabinets, marble countertops, and integrated appliance layouts. Click to view photos.</p>
+          <span style="color: var(--color-gold); font-size: 0.85rem; font-weight: 500; display: inline-flex; align-items: center; gap: 0.5rem; text-transform: uppercase; letter-spacing: 0.05em;">
+            View Details <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
+          </span>
+        </div>
+
+        <!-- Luxury TV Lounges -->
+        <div class="interior-card reveal reveal-delay-2" onclick="openPortfolioModal('Fluted Accent Wall & TV Lounge Console')">
+          <span class="interior-icon">🛋</span>
+          <h3>Luxury TV Lounges</h3>
+          <p>Premium statement wall paneling combining fluted wood textures, golden accents, marble backings, media consoles, and layered ambient lighting. Click to view photos.</p>
+          <span style="color: var(--color-gold); font-size: 0.85rem; font-weight: 500; display: inline-flex; align-items: center; gap: 0.5rem; text-transform: uppercase; letter-spacing: 0.05em;">
+            View Details <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
+          </span>
+        </div>
+
+        <!-- Bedroom Interiors -->
+        <div class="interior-card reveal reveal-delay-3" onclick="openPortfolioModal('Boho-Luxe Master Bedroom Wardrobe')">
+          <span class="interior-icon">🛏</span>
+          <h3>Bedroom Interiors</h3>
+          <p>Complete custom master bedroom interior layouts: space-saving wall wardrobes, upholstered headboards, ambient backlights, side tables, and dressing units. Click to view photos.</p>
+          <span style="color: var(--color-gold); font-size: 0.85rem; font-weight: 500; display: inline-flex; align-items: center; gap: 0.5rem; text-transform: uppercase; letter-spacing: 0.05em;">
+            View Details <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
+          </span>
+        </div>
+
+        <!-- Office Cabins -->
+        <div class="interior-card reveal" onclick="openPortfolioModal('Executive Office Cabin Suite')">
+          <span class="interior-icon">🪑</span>
+          <h3>Office Cabins</h3>
+          <p>Corporate executive suites: solid veneer desks, modular filing systems, bookshelves, and acoustic wall panels. Tailored for comfort. Click to view photos.</p>
+          <span style="color: var(--color-gold); font-size: 0.85rem; font-weight: 500; display: inline-flex; align-items: center; gap: 0.5rem; text-transform: uppercase; letter-spacing: 0.05em;">
+            View Details <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
+          </span>
+        </div>
+      </div>
+
+      <!-- Gold Badge Strip -->
+      <div class="interior-badge-strip reveal">
+        <div class="interior-badge-item">High-End UV & Marble Finishes</div>
+        <div class="interior-badge-item">Trusted Across Karachi</div>
+        <div class="interior-badge-item">Custom Sizes Available</div>
+        <div class="interior-badge-item">30+ Years Legacy</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ----------------------------------------------------
+       PORTFOLIO GRID SECTION
+       ---------------------------------------------------- -->
+  <section id="portfolio">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Our Work Showcase</span>
+        <h2 class="section-title">Our Project Portfolio</h2>
+        <p class="section-desc">Explore photographs of real projects executed by our design and carpentry teams across Karachi. Click any project to see full details.</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="portfolio-tabs reveal">
+        <button class="portfolio-tab-btn active" onclick="filterPortfolio('all')">All Work</button>
+        <button class="portfolio-tab-btn" onclick="filterPortfolio('doors')">Doors</button>
+        <button class="portfolio-tab-btn" onclick="filterPortfolio('kitchens')">Kitchens</button>
+        <button class="portfolio-tab-btn" onclick="filterPortfolio('lounges')">TV Lounges</button>
+        <button class="portfolio-tab-btn" onclick="filterPortfolio('bedrooms')">Bedrooms</button>
+        <button class="portfolio-tab-btn" onclick="filterPortfolio('offices')">Executive Offices</button>
+      </div>
+
+      <!-- Dynamic Portfolio Grid -->
+      <div class="portfolio-grid reveal" id="portfolio-grid-container">
+        <!-- Rendered in JS -->
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ----------------------------------------------------
+       SECTION 5 — PREMIUM WOOD SELECTION
+       ---------------------------------------------------- -->
+  <section id="materials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Sourcing Only The Finest</span>
+        <h2 class="section-title">Premium Wood Selection</h2>
+        <p class="section-desc">Our craftsmen select individual timber lots based on grain quality, moisture content, and structural density to match specific joinery criteria.</p>
+      </div>
+
+      <!-- Materials Cards Grid -->
+      <div class="materials-grid">
+        <!-- Kail Wood -->
+        <div class="material-card reveal reveal-delay-1">
+          <!-- Custom SVG wood grain representation overlay -->
+          <svg class="material-grain-bg" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <path d="M 0,10 Q 30,12 50,8 T 100,10 M 0,30 Q 20,28 60,32 T 100,28 M 0,50 Q 40,48 70,52 T 100,50 M 0,70 Q 15,73 50,68 T 100,72 M 0,90 Q 35,88 80,92 T 100,90" fill="none" stroke="currentColor" stroke-width="0.5"/>
+          </svg>
+          <div class="material-header">
+            <h3 class="material-title">Kail Wood</h3>
+            <span class="material-origin">Imported / Softwood</span>
+          </div>
+          <p class="material-desc">Features a straight, fine grain and natural warm color. Highly receptive to polishes and paints, and highly cost-effective for indoor frames.</p>
+          <div class="material-footer">
+            <span class="material-grade">Standard Timber</span>
+            <span class="material-grade" style="color: var(--color-gold);">Grade A</span>
+          </div>
+        </div>
+
+        <!-- Deodar Wood -->
+        <div class="material-card reveal reveal-delay-2">
+          <svg class="material-grain-bg" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <path d="M 0,15 C 20,10 40,25 60,12 C 80,5 90,20 100,15 M 0,45 C 30,40 50,55 70,42 C 90,30 95,50 100,45 M 0,75 C 20,70 40,85 60,72 C 80,60 90,80 100,75" fill="none" stroke="currentColor" stroke-width="0.5"/>
+          </svg>
+          <div class="material-header">
+            <h3 class="material-title">Deodar (Dihari) Wood</h3>
+            <span class="material-origin">Local / Softwood</span>
+          </div>
+          <p class="material-desc">Karachi's trusted timber. Celebrated for its distinct woody aroma and natural defensive properties against rot and termite infestations.</p>
+          <div class="material-footer">
+            <span class="material-grade">Premium Durability</span>
+            <span class="material-grade" style="color: var(--color-gold);">Grade A+</span>
+          </div>
+        </div>
+
+        <!-- Ash Wood -->
+        <div class="material-card reveal reveal-delay-3">
+          <svg class="material-grain-bg" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <path d="M 0,5 Q 50,15 100,5 M 0,25 Q 50,45 100,25 M 0,45 Q 50,65 100,45 M 0,65 Q 50,85 100,65 M 0,85 Q 50,105 100,85" fill="none" stroke="currentColor" stroke-width="0.5"/>
+          </svg>
+          <div class="material-header">
+            <h3 class="material-title">Ash Wood</h3>
+            <span class="material-origin">Imported Hardwood</span>
+          </div>
+          <p class="material-desc">A heavy, dense hardwood with prominent and elegant swirling grains. Extremely strong and takes stains beautifully for paneling.</p>
+          <div class="material-footer">
+            <span class="material-grade">Luxury Joinery</span>
+            <span class="material-grade" style="color: var(--color-gold);">Premium</span>
+          </div>
+        </div>
+
+        <!-- Oak Wood -->
+        <div class="material-card reveal">
+          <svg class="material-grain-bg" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <path d="M 0,20 Q 25,15 50,20 T 100,20 M 0,40 Q 25,35 50,40 T 100,40 M 0,60 Q 25,55 50,60 T 100,60 M 0,80 Q 25,75 50,80 T 100,80" fill="none" stroke="currentColor" stroke-width="0.5"/>
+          </svg>
+          <div class="material-header">
+            <h3 class="material-title">Oak Wood</h3>
+            <span class="material-origin">Imported Hardwood</span>
+          </div>
+          <p class="material-desc">An industry benchmark for luxury. Known for its rich textures and hard-wearing resistance. Ideal for statement main doors.</p>
+          <div class="material-footer">
+            <span class="material-grade">Ultimate Luxury</span>
+            <span class="material-grade" style="color: var(--color-gold);">Elite Selection</span>
+          </div>
+        </div>
+
+        <!-- Pine Wood -->
+        <div class="material-card reveal">
+          <svg class="material-grain-bg" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <path d="M 0,10 Q 50,5 100,10 M 0,30 Q 50,25 100,30 M 0,50 Q 50,45 100,50 M 0,70 Q 50,65 100,70 M 0,90 Q 50,85 100,90" fill="none" stroke="currentColor" stroke-width="0.5"/>
+          </svg>
+          <div class="material-header">
+            <h3 class="material-title">Pine Wood</h3>
+            <span class="material-origin">Imported / Softwood</span>
+          </div>
+          <p class="material-desc">Lightweight, with a neat rustic knot layout. Perfect for creating boho-luxe, minimal wooden design highlights and custom furniture pieces.</p>
+          <div class="material-footer">
+            <span class="material-grade">Boho Minimalism</span>
+            <span class="material-grade" style="color: var(--color-gold);">Grade A</span>
+          </div>
+        </div>
+
+        <!-- MDF / Plywood -->
+        <div class="material-card reveal">
+          <svg class="material-grain-bg" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <line x1="0" y1="10" x2="100" y2="10" stroke="currentColor" stroke-width="0.5"/>
+            <line x1="0" y1="30" x2="100" y2="30" stroke="currentColor" stroke-width="0.5"/>
+            <line x1="0" y1="50" x2="100" y2="50" stroke="currentColor" stroke-width="0.5"/>
+            <line x1="0" y1="70" x2="100" y2="70" stroke="currentColor" stroke-width="0.5"/>
+            <line x1="0" y1="90" x2="100" y2="90" stroke="currentColor" stroke-width="0.5"/>
+          </svg>
+          <div class="material-header">
+            <h3 class="material-title">MDF / Plywood</h3>
+            <span class="material-origin">Engineered Board</span>
+          </div>
+          <p class="material-desc">High-density engineered options providing uniform thickness, stability against cracks, and a flat surface ideal for laminate application.</p>
+          <div class="material-footer">
+            <span class="material-grade">Modular Interiors</span>
+            <span class="material-grade" style="color: var(--color-gold);">Water-Resistant</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="material-note reveal">
+        <p>"Custom sizes, seasoned treatments, and special carving designs also available upon client request."</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ----------------------------------------------------
+       SECTION 6 — WHY CHOOSE US
+       ---------------------------------------------------- -->
+  <section id="why-choose-us">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Our Foundations</span>
+        <h2 class="section-title">Why Choose Us</h2>
+        <p class="section-desc">Over three decades of architectural woodworking has taught us that quality is not a metric, but a habit.</p>
+      </div>
+
+      <div class="pillars-grid">
+        <!-- Strong & Durable Quality -->
+        <div class="pillar-item reveal reveal-delay-1">
+          <div class="pillar-icon-outer">
+            <div class="pillar-icon-inner">
+              <svg viewBox="0 0 24 24">
+                <path d="M12,2 L3,6 L3,12 C3,17 7,21 12,22 C17,21 21,17 21,12 L21,6 L12,2 Z" />
+                <path d="M9,11 L11,13 L15,9" />
+              </svg>
+            </div>
+          </div>
+          <h3 class="pillar-title">Strong & Durable Quality</h3>
+          <p class="pillar-desc">Only seasoned timbers, chemically treated to endure humidity, avoiding any expansion or warping issues.</p>
+        </div>
+
+        <!-- Fine Finishing -->
+        <div class="pillar-item reveal reveal-delay-2">
+          <div class="pillar-icon-outer">
+            <div class="pillar-icon-inner">
+              <svg viewBox="0 0 24 24">
+                <path d="M12,2 L15,9 L22,9 L17,14 L19,21 L12,17 L5,21 L7,14 L2,9 L9,9 Z" />
+              </svg>
+            </div>
+          </div>
+          <h3 class="pillar-title">Fine Finishing</h3>
+          <p class="pillar-desc">Multiple sanding cycles, gold-standard coatings, and meticulous edge detailing for flawless surfaces.</p>
+        </div>
+
+        <!-- Modern & Classic Designs -->
+        <div class="pillar-item reveal reveal-delay-3">
+          <div class="pillar-icon-outer">
+            <div class="pillar-icon-inner">
+              <svg viewBox="0 0 24 24">
+                <path d="M12,2 C6.48,2 2,6.48 2,12 C2,17.52 6.48,22 12,22 C17.52,22 22,17.52 22,12 C22,6.48 17.52,2 L12,2 Z" />
+                <path d="M12,6 L12,18" />
+                <path d="M6,12 L18,12" />
+                <circle cx="12" cy="12" r="4" />
+              </svg>
+            </div>
+          </div>
+          <h3 class="pillar-title">Modern & Classic Designs</h3>
+          <p class="pillar-desc">A deep catalog blending modern minimal clean patterns with classic, heritage carvings.</p>
+        </div>
+
+        <!-- Best & Reasonable Price -->
+        <div class="pillar-item reveal">
+          <div class="pillar-icon-outer">
+            <div class="pillar-icon-inner">
+              <svg viewBox="0 0 24 24">
+                <rect x="2" y="6" width="20" height="12" rx="2" />
+                <circle cx="12" cy="12" r="3" />
+                <line x1="6" y1="12" x2="6.01" y2="12" />
+                <line x1="18" y1="12" x2="18.01" y2="12" />
+              </svg>
+            </div>
+          </div>
+          <h3 class="pillar-title">Best & Reasonable Price</h3>
+          <p class="pillar-desc">Direct workshop sourcing eliminates retail dealer margins, passing the cost savings directly to you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ----------------------------------------------------
+       SECTION 7 — INSTAGRAM FEED STRIP
+       ---------------------------------------------------- -->
+  <section id="instagram-strip">
+    <div class="container" style="text-align: center;">
+      <div class="section-header reveal" style="margin-bottom: 3rem;">
+        <span class="section-subtitle">Real Transformations</span>
+        <h2 class="section-title">Follow Our Work</h2>
+        <p class="section-desc">Witness real projects, daily workshop updates, and interior design transformations across Karachi.</p>
+      </div>
+
+      <!-- Instagram Auto-Scroll strip -->
+      <div class="insta-marquee-container reveal">
+        <div class="insta-marquee-track" id="insta-marquee-track">
+          <!-- 10 Tiles created in Javascript -->
+        </div>
+      </div>
+
+      <!-- Handle CTA Link -->
+      <div class="insta-cta-box reveal">
+        <a href="https://www.instagram.com/velora.interiors.pk?igsh=MW84Y2NncmN5Nno5Mg==" target="_blank" rel="noopener noreferrer" class="insta-handle-link">
+          @velora.interiors.pk
+        </a>
+        <a href="https://www.instagram.com/velora.interiors.pk?igsh=MW84Y2NncmN5Nno5Mg==" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+          <i data-lucide="instagram"></i> Follow on Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ----------------------------------------------------
+       SECTION 8 — CONTACT / CTA BANNER
+       ---------------------------------------------------- -->
+  <section id="contact">
+    <div class="contact-ambient-gradient"></div>
+    <div class="container contact-wrapper">
+      <div class="reveal">
+        <h2 class="contact-title">Ready to Transform Your Home?</h2>
+        <p class="contact-desc">Visit our Karachi showroom workshop or speak to our designers today. Let's draft your custom layouts together.</p>
+        
+        <a href="https://www.google.com/maps/search/?api=1&query=Sindhi+Hotel+Liaquatabad+Karachi" target="_blank" rel="noopener noreferrer" class="contact-address">
+          <i data-lucide="map-pin"></i> Store Address: Liquatabad, Sindhi Hotel, Karachi (Click for Maps)
+        </a>
+
+        <div class="contact-buttons">
+          <!-- WhatsApp Button -->
+          <a href="https://wa.me/923147440903?text=Hi%20Velora%20Interiors%2C%20I%20would%20like%20to%20discuss%20a%20new%20interior%2Fdoor%20project%20with%20you." target="_blank" rel="noopener noreferrer" class="btn btn-gold contact-btn">
+            <i data-lucide="message-square"></i> WhatsApp: 03147440903
+          </a>
+          <!-- Email Button -->
+          <a href="mailto:velora.interiors.pk@gmail.com?subject=Inquiry%20from%20Website" class="btn btn-outline-gold contact-btn" style="border-color: rgba(201, 169, 110, 0.4);">
+            <i data-lucide="mail"></i> Email Us
+          </a>
+          <!-- Instagram Button -->
+          <a href="https://www.instagram.com/velora.interiors.pk?igsh=MW84Y2NncmN5Nno5Mg==" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold contact-btn" style="border-color: rgba(201, 169, 110, 0.4);">
+            <i data-lucide="instagram"></i> Follow @velora.interiors.pk
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ----------------------------------------------------
+       FOOTER
+       ---------------------------------------------------- -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Info -->
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo">
+            <div class="footer-logo-emblem">
+              <svg viewBox="0 0 24 24">
+                <path d="M12,18 C10,18 9,15 9,13 C9,11 11,8 12,8 C13,8 15,11 15,13 C15,15 14,18 12,18 Z" />
+                <path d="M10,8 L14,8 L13,4 L11,4 Z" />
+                <path d="M12,8 Q12,5 14,3" />
+                <path d="M12,7 Q11,5 9,4" />
+              </svg>
+            </div>
+            <div class="footer-logo-text">Velora <span>Interiors</span></div>
+          </a>
+          <p class="footer-tagline">"Your Vision. Our Expertise. A Promise You Can Trust."</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="footer-title">Quick Links</h3>
+          <div class="footer-links">
+            <a href="#hero" class="footer-link">Home</a>
+            <a href="#about" class="footer-link">Our Story</a>
+            <a href="#doors" class="footer-link">Doors Collection</a>
+            <a href="#interiors" class="footer-link">Interior Services</a>
+            <a href="#portfolio" class="footer-link">Our Portfolio</a>
+            <a href="#contact" class="footer-link">Contact Us</a>
+          </div>
+        </div>
+
+        <!-- Social Media Links -->
+        <div>
+          <h3 class="footer-title">Connect with Us</h3>
+          <p style="color: rgba(249, 246, 241, 0.6); font-size: 0.9rem; margin-bottom: 1.5rem;">Stay updated with our latest design codes and project handovers.</p>
+          <div class="footer-social-list">
+            <!-- WhatsApp -->
+            <a href="https://wa.me/923147440903" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </a>
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/velora.interiors.pk?igsh=MW84Y2NncmN5Nno5Mg==" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/velora.interiors" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright Bar -->
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          © 2025 Velora Interiors, Karachi. Founded by Haji Younus. All Rights Reserved.
+        </div>
+        <div class="footer-copyright" style="font-size: 0.75rem;">
+          Specialists in Solid Wood, Modern Kitchens, TV Lounges, & Bedrooms.
+        </div>
+      </div>
+
+      <div class="footer-bottom-accent"></div>
+    </div>
+  </footer>
+
+
+  <!-- ----------------------------------------------------
+       MODAL: PDF CATALOG VIEWER
+       ---------------------------------------------------- -->
+  <div id="catalog-modal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close" id="close-catalog-btn">&times;</button>
+      <h3 class="catalog-title">Velora Interiors — Door Design Catalog</h3>
+      <div class="catalog-viewer-container">
+        <button class="viewer-nav-btn" id="prev-page-btn" aria-label="Previous Page">&#x2190;</button>
+        <div class="catalog-image-frame">
+          <img id="catalog-page-img" src="./assets/doors/door_catalog_page_1.webp" alt="Velora Interiors Door Design Catalog Page">
+        </div>
+        <button class="viewer-nav-btn" id="next-page-btn" aria-label="Next Page">&#x2192;</button>
+      </div>
+      
+      <div class="catalog-info-bar">
+        <span class="catalog-page-indicator" id="catalog-page-num">Page 1 of 41</span>
+        <a href="" id="catalog-wa-btn" target="_blank" rel="noopener noreferrer" class="btn btn-gold" style="padding: 0.6rem 1.5rem; font-size: 0.75rem;">
+          <i data-lucide="message-square" style="width: 14px; height: 14px;"></i> Inquire About This Design on WhatsApp
+        </a>
+      </div>
+
+      <!-- Scrollable Thumbnail Bar -->
+      <div class="catalog-thumbnails-container" id="catalog-thumbnails">
+        <!-- Thumbnails populated in JS -->
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ----------------------------------------------------
+       MODAL: PORTFOLIO DETAILS
+       ---------------------------------------------------- -->
+  <div id="portfolio-modal" class="modal">
+    <div class="modal-content" style="max-width: 850px;">
+      <button class="modal-close" id="close-portfolio-btn">&times;</button>
+      <div class="portfolio-modal-grid">
+        <div class="portfolio-modal-image-frame">
+          <img id="portfolio-modal-img" src="" alt="Velora Interiors Project Portfolio Photo">
+        </div>
+        <div class="portfolio-modal-details">
+          <h3 id="portfolio-modal-title">Project Title</h3>
+          <p id="portfolio-modal-desc">Project description goes here...</p>
+          
+          <h4 style="font-family: var(--font-sans); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-gold); margin-bottom: 0.75rem; font-weight: 600;">Custom Features & Materials:</h4>
+          <ul class="portfolio-modal-features" id="portfolio-modal-features">
+            <!-- Feature list populated in JS -->
+          </ul>
+          
+          <a href="" id="portfolio-modal-wa-btn" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+            <i data-lucide="message-square"></i> Inquire About This Project
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ----------------------------------------------------
+       JAVASCRIPT INTERACTIONS & MOTION LOOPS
+       ---------------------------------------------------- -->
+  <script>
+    /* --------------------------------------------------
+       PORTFOLIO ITEMS DATASET (USING REAL VIDEO FRAMES)
+       -------------------------------------------------- */
+    const portfolioItems = [
+      {
+        title: "Veneer Flushed Main Entrance",
+        category: "doors",
+        image: "./assets/luxury_door.webp",
+        page: 1, // Opens catalog page 1
+        description: "Handcrafted from seasoned Oak and chemically treated wood cores, this statement entrance door features solid wood framing, custom trim moldings, and high-durability finish designed to withstand the Karachi humidity.",
+        features: ["Seasoned Ash / Oak Solid Frame", "Moisture Resistant Chemically Treated Core", "Luxury Polish Finish", "Warping & Termite Resistance Guarantee"]
+      },
+      {
+        title: "UV High-Gloss Modern Kitchen",
+        category: "kitchens",
+        image: "./assets/kitchen.webp",
+        description: "An elegant, bespoke kitchen installation featuring water-resistant modular cabinets faced with premium Turkish high-gloss UV panels. Completed with seamless quartz countertops, brass hardware, and integrated appliances.",
+        features: ["Water-Resistant MDF Cabinet Shells", "Turkish UV High-Gloss Panel Doors", "Soft-Close Hinges & Drawer Runners", "Custom Quartz Stone Countertops"]
+      },
+      {
+        title: "Fluted Accent Wall & TV Lounge Console",
+        category: "lounges",
+        image: "./assets/tv_lounge.webp",
+        description: "A custom TV wall lounge solution featuring premium fluted Ash wood panels, gold lining details, an open-shelf console unit in dark walnut veneer, and a glowing LED false ceiling layout.",
+        features: ["Fluted Ash Wood Vertical Panelling", "Walnut Veneer Hanging TV Console", "Warm Ambient Backlit LED Channel", "Integrated Wire Management System"]
+      },
+      {
+        title: "Boho-Luxe Master Bedroom Wardrobe",
+        category: "bedrooms",
+        image: "./assets/bedroom.webp",
+        description: "Tailored floor-to-ceiling bedroom storage system designed with fluted sliding panels, warm cream laminate finish, dedicated organizer drawers, and a matching custom upholstered bed frame.",
+        features: ["Floor-to-Ceiling Wardrobes with Soft Close", "Fluted Oak Sliding Panels", "Integrated Dressing Mirror & Lighting", "Custom Velvet Bed Headboard Joinery"]
+      },
+      {
+        title: "Executive Office Cabin Suite",
+        category: "offices",
+        image: "./assets/office_cabin.webp",
+        description: "An elite executive workspace custom-crafted for efficiency and luxury. Includes a solid ash desk with floating drawers, matching bookshelves with integrated cabinet storage, and sound-absorbing fluted panelling.",
+        features: ["Ash Hardwood Veneer Executive Desk", "Sound-Absorbing Fluted Wood Wall", "Custom Floating Bookshelves", "Matte Acrylic Cabinet Doors"]
+      },
+      {
+        title: "CODE 1007 - Classic Ash Door",
+        category: "doors",
+        image: "./assets/doors/door_catalog_page_8.webp",
+        page: 8,
+        description: "Classic deep-grooved panel design from our Ash Wood signature catalog. Sourced directly from our workshop, crafted to fit any standard frame size.",
+        features: ["100% Solid Ash Wood Panels", "Classic Deep Router Grooved Details", "Multi-Coat Premium Polish Finish", "Direct Workshop Price Sourcing"]
+      },
+      {
+        title: "CODE 0056 - Modern Laminate Door",
+        category: "doors",
+        image: "./assets/doors/door_catalog_page_20.webp",
+        page: 20,
+        description: "Scratch-resistant modern door surfaced with HPL laminate sheet, showcasing subtle horizontal wood textures and zero-maintenance finishes.",
+        features: ["High-Pressure Laminate (HPL) Surface", "Heavy-Duty Honeycomb Core Structure", "Aluminum Strip Accent Inlays", "Zero Paint/Polish Maintenance Needed"]
+      },
+      {
+        title: "CODE J51 - Skin Interior Door",
+        category: "doors",
+        image: "./assets/doors/door_catalog_page_35.webp",
+        page: 35,
+        description: "High-density molded interior door skin featuring uniform quality and elegant, minimalist styling. Highly cost-effective for multi-unit apartment complexes.",
+        features: ["High Density Fiberskin Molded Face", "Lightweight Pine Wood Frame", "Economical Pricing Packages", "Excellent for Office & Bedroom Interiors"]
+      }
+    ];
+
+    /* --------------------------------------------------
+       GLOBAL PDF CATALOG STATE
+       -------------------------------------------------- */
+    let currentCatalogPage = 1;
+    const totalCatalogPages = 41;
+
+    document.addEventListener("DOMContentLoaded", () => {
+      // 1. Populate Door Code Marquee
+      populateDoorsMarquee();
+
+      // 2. Populate Instagram Marquee
+      populateInstaMarquee();
+
+      // 3. Render Portfolio Items Grid
+      renderPortfolioItems(portfolioItems);
+
+      // 4. Initialize Lucide Icons EXACTLY ONCE for all static and dynamic elements on load
+      lucide.createIcons();
+
+      /* --------------------------------------------------
+         STICKY HEADER TRANSITION
+         -------------------------------------------------- */
+      const header = document.getElementById("main-header");
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 50) {
+          header.classList.remove("transparent");
+          header.classList.add("solid");
+        } else {
+          header.classList.remove("solid");
+          header.classList.add("transparent");
+        }
+      });
+
+      /* --------------------------------------------------
+         MOBILE OVERLAY NAVIGATION MENU
+         -------------------------------------------------- */
+      const hamburgerBtn = document.getElementById("hamburger-btn");
+      const mobileNav = document.getElementById("mobile-nav");
+      const mobileLinks = document.querySelectorAll(".mobile-nav-link");
+
+      function toggleMenu() {
+        hamburgerBtn.classList.toggle("active");
+        mobileNav.classList.toggle("active");
+        document.body.classList.toggle("overflow-hidden");
+      }
+
+      hamburgerBtn.addEventListener("click", toggleMenu);
+
+      mobileLinks.forEach(link => {
+        link.addEventListener("click", () => {
+          if (mobileNav.classList.contains("active")) {
+            toggleMenu();
+          }
+        });
+      });
+
+      /* --------------------------------------------------
+         INTERSECTION OBSERVER FOR FADE-IN ENTRANCES
+         -------------------------------------------------- */
+      const revealElements = document.querySelectorAll(".reveal");
+      const observerOptions = {
+        root: null,
+        rootMargin: "0px",
+        threshold: 0.1
+      };
+
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            
+            // Check if this entry contains count-up stats
+            const stats = entry.target.querySelectorAll(".stat-number[data-target]");
+            if (stats.length > 0) {
+              stats.forEach(stat => {
+                animateCounter(stat);
+              });
+            }
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      revealElements.forEach(el => revealObserver.observe(el));
+
+      /* --------------------------------------------------
+         ANIMATED COUNTER FOR STATS SECTION
+         -------------------------------------------------- */
+      function animateCounter(counterElement) {
+        const target = parseInt(counterElement.getAttribute("data-target"), 10);
+        const duration = 2000;
+        const start = 0;
+        let startTime = null;
+
+        function step(timestamp) {
+          if (!startTime) startTime = timestamp;
+          const progress = Math.min((timestamp - startTime) / duration, 1);
+          const easeProgress = progress * (2 - progress);
+          const currentVal = Math.floor(easeProgress * (target - start) + start);
+          counterElement.textContent = currentVal;
+          if (progress < 1) {
+            requestAnimationFrame(step);
+          } else {
+            counterElement.textContent = target;
+          }
+        }
+        requestAnimationFrame(step);
+      }
+
+      /* --------------------------------------------------
+         HERO SECTION: 3D PARALLAX MOUSE EFFECT
+         -------------------------------------------------- */
+      const hero = document.getElementById("hero");
+      const floatingCards = document.querySelectorAll(".floating-card");
+
+      hero.addEventListener("mousemove", (e) => {
+        const width = hero.offsetWidth;
+        const height = hero.offsetHeight;
+        const mouseX = (e.clientX / width) - 0.5;
+        const mouseY = (e.clientY / height) - 0.5;
+
+        floatingCards.forEach(card => {
+          const factorX = parseFloat(card.getAttribute("data-parallax-x"));
+          const factorY = parseFloat(card.getAttribute("data-parallax-y"));
+          
+          const translateX = mouseX * width * factorX;
+          const translateY = mouseY * height * factorY;
+          const rotate = mouseX * 20 * factorX;
+
+          card.style.transform = `translate3d(${translateX}px, ${translateY}px, 0) rotate(${rotate}deg)`;
+        });
+      });
+
+      // Reset parallax on mouse leave
+      hero.addEventListener("mouseleave", () => {
+        floatingCards.forEach(card => {
+          card.style.transform = "translate3d(0, 0, 0) rotate(0deg)";
+        });
+      });
+
+      /* --------------------------------------------------
+         HERO CANVAS: BLUEPRINT CONNECTING LINES
+         -------------------------------------------------- */
+      const canvas = document.getElementById("hero-canvas");
+      const ctx = canvas.getContext("2d");
+
+      function resizeCanvas() {
+        canvas.width = canvas.parentElement.offsetWidth;
+        canvas.height = canvas.parentElement.offsetHeight;
+      }
+      
+      resizeCanvas();
+      window.addEventListener("resize", resizeCanvas);
+
+      function drawConnections() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        
+        const cardPositions = [];
+        floatingCards.forEach(card => {
+          const rect = card.getBoundingClientRect();
+          const canvasRect = canvas.getBoundingClientRect();
+          
+          const cx = rect.left - canvasRect.left + (rect.width / 2);
+          const cy = rect.top - canvasRect.top + (rect.height / 2);
+          cardPositions.push({ x: cx, y: cy });
+        });
+
+        ctx.strokeStyle = "rgba(201, 169, 110, 0.4)";
+        ctx.lineWidth = 1;
+        ctx.setLineDash([4, 6]);
+
+        ctx.beginPath();
+        for (let i = 0; i < cardPositions.length; i++) {
+          for (let j = i + 1; j < cardPositions.length; j++) {
+            const dx = cardPositions[i].x - cardPositions[j].x;
+            const dy = cardPositions[i].y - cardPositions[j].y;
+            const distance = Math.sqrt(dx * dx + dy * dy);
+            
+            if (distance < 300) {
+              ctx.moveTo(cardPositions[i].x, cardPositions[i].y);
+              ctx.lineTo(cardPositions[j].x, cardPositions[j].y);
+            }
+          }
+        }
+        ctx.stroke();
+
+        ctx.setLineDash([]);
+        cardPositions.forEach(pos => {
+          ctx.beginPath();
+          ctx.arc(pos.x, pos.y, 4, 0, Math.PI * 2);
+          ctx.fillStyle = "var(--color-gold)";
+          ctx.fill();
+          
+          ctx.beginPath();
+          ctx.arc(pos.x, pos.y, 8, 0, Math.PI * 2);
+          ctx.strokeStyle = "rgba(201, 169, 110, 0.3)";
+          ctx.stroke();
+        });
+
+        requestAnimationFrame(drawConnections);
+      }
+
+      requestAnimationFrame(drawConnections);
+
+      /* --------------------------------------------------
+         MODAL VIEWERS: EVENT LISTENERS
+         -------------------------------------------------- */
+      // Catalog Modal close
+      document.getElementById("close-catalog-btn").addEventListener("click", () => {
+        document.getElementById("catalog-modal").classList.remove("open");
+        document.body.classList.remove("overflow-hidden");
+      });
+
+      // Portfolio Modal close
+      document.getElementById("close-portfolio-btn").addEventListener("click", () => {
+        document.getElementById("portfolio-modal").classList.remove("open");
+        document.body.classList.remove("overflow-hidden");
+      });
+
+      // Catalog controls
+      document.getElementById("prev-page-btn").addEventListener("click", () => {
+        if (currentCatalogPage > 1) {
+          updateCatalogPage(currentCatalogPage - 1);
+        } else {
+          updateCatalogPage(totalCatalogPages);
+        }
+      });
+
+      document.getElementById("next-page-btn").addEventListener("click", () => {
+        if (currentCatalogPage < totalCatalogPages) {
+          updateCatalogPage(currentCatalogPage + 1);
+        } else {
+          updateCatalogPage(1);
+        }
+      });
+
+      // Close modal on overlay click
+      window.addEventListener("click", (e) => {
+        const catalogModal = document.getElementById("catalog-modal");
+        const portfolioModal = document.getElementById("portfolio-modal");
+        
+        if (e.target === catalogModal) {
+          catalogModal.classList.remove("open");
+          document.body.classList.remove("overflow-hidden");
+        }
+        if (e.target === portfolioModal) {
+          portfolioModal.classList.remove("open");
+          document.body.classList.remove("overflow-hidden");
+        }
+      });
+
+      // Generate thumbnails inside Catalog Modal
+      populateCatalogThumbnails();
+    });
+
+    /* --------------------------------------------------
+       DOOR MARQUEE GENERATOR
+       -------------------------------------------------- */
+    const doorCodes = [
+      { code: "CODE 1005", page: 2 },
+      { code: "CODE 1006", page: 5 },
+      { code: "CODE 1007", page: 8 },
+      { code: "CODE 1008", page: 11 },
+      { code: "CODE 1009", page: 14 },
+      { code: "CODE 0055", page: 17 },
+      { code: "CODE 0056", page: 20 },
+      { code: "CODE 001/004", page: 23 },
+      { code: "CODE 005/7", page: 26 },
+      { code: "J1–J10", page: 29 },
+      { code: "J31–J40", page: 32 },
+      { code: "J51–J60", page: 35 }
+    ];
+
+    const marqueeDoors = document.getElementById("marquee-track-doors");
+
+    function populateDoorsMarquee() {
+      for (let loop = 0; loop < 2; loop++) {
+        doorCodes.forEach((item, idx) => {
+          const card = document.createElement("div");
+          card.className = "code-card";
+          
+          let svgPaths = "";
+          if (idx % 3 === 0) {
+            svgPaths = `<rect x="5" y="5" width="50" height="100" />
+                        <circle cx="47" cy="55" r="1.5" />
+                        <rect x="12" y="15" width="36" height="20" />
+                        <rect x="12" y="42" width="36" height="20" />
+                        <rect x="12" y="69" width="36" height="26" />`;
+          } else if (idx % 3 === 1) {
+            svgPaths = `<rect x="5" y="5" width="50" height="100" />
+                        <circle cx="47" cy="55" r="1.5" />
+                        <line x1="20" y1="5" x2="20" y2="105" />
+                        <line x1="10" y1="35" x2="50" y2="35" />
+                        <line x1="10" y1="70" x2="50" y2="70" />`;
+          } else {
+            svgPaths = `<rect x="5" y="5" width="50" height="100" />
+                        <circle cx="47" cy="55" r="1.5" />
+                        <rect x="12" y="12" width="36" height="30" style="stroke-dasharray: 2, 2;" />
+                        <line x1="30" y1="12" x2="30" y2="42" />
+                        <rect x="12" y="52" width="36" height="42" />`;
+          }
+
+          card.innerHTML = `
+            <div class="code-door-preview">
+              <svg viewBox="0 0 60 110">
+                ${svgPaths}
+              </svg>
+            </div>
+            <span class="code-number">${item.code}</span>
+          `;
+          
+          card.addEventListener("click", () => {
+            openCatalogAtPage(item.page);
+          });
+
+          marqueeDoors.appendChild(card);
+        });
+      }
+    }
+
+    /* --------------------------------------------------
+       PORTFOLIO RENDERING & FILTERING
+       -------------------------------------------------- */
+    function renderPortfolioItems(items) {
+      const grid = document.getElementById("portfolio-grid-container");
+      grid.innerHTML = "";
+
+      items.forEach(item => {
+        const element = document.createElement("div");
+        element.className = "portfolio-grid-item";
+        element.setAttribute("data-category", item.category);
+        
+        element.innerHTML = `
+          <img src="${item.image}" alt="${item.title}" loading="lazy">
+          <div class="portfolio-grid-overlay">
+            <p>${item.category}</p>
+            <h4>${item.title}</h4>
+            <svg class="lucide" data-lucide="${item.page ? 'book-open' : 'zoom-in'}"></svg>
+          </div>
+        `;
+
+        element.addEventListener("click", () => {
+          if (item.page) {
+            openCatalogAtPage(item.page);
+          } else {
+            openPortfolioModal(item.title);
+          }
+        });
+
+        grid.appendChild(element);
+      });
+    }
+
+    function filterPortfolio(category) {
+      const buttons = document.querySelectorAll(".portfolio-tab-btn");
+      buttons.forEach(btn => {
+        if (btn.textContent.toLowerCase().includes(category === "all" ? "all" : category.slice(0, -1))) {
+          btn.classList.add("active");
+        } else {
+          btn.classList.remove("active");
+        }
+      });
+
+      const items = document.querySelectorAll(".portfolio-grid-item");
+      items.forEach(item => {
+        const itemCat = item.getAttribute("data-category");
+        if (category === "all" || itemCat === category) {
+          item.style.display = "block";
+        } else {
+          item.style.display = "none";
+        }
+      });
+    }
+
+    /* --------------------------------------------------
+       PORTFOLIO LIGHTBOX VIEW
+       -------------------------------------------------- */
+    function openPortfolioModal(projectTitle) {
+      const project = portfolioItems.find(p => p.title === projectTitle);
+      if (!project) return;
+
+      document.getElementById("portfolio-modal-img").src = project.image;
+      document.getElementById("portfolio-modal-title").textContent = project.title;
+      document.getElementById("portfolio-modal-desc").textContent = project.description;
+      
+      const featuresUl = document.getElementById("portfolio-modal-features");
+      featuresUl.innerHTML = "";
+      project.features.forEach(feat => {
+        const li = document.createElement("li");
+        li.textContent = feat;
+        featuresUl.appendChild(li);
+      });
+
+      const waBtn = document.getElementById("portfolio-modal-wa-btn");
+      waBtn.href = `https://wa.me/923147440903?text=Hi%20Velora%20Interiors%2C%20I'm%20inquiring%20about%20your%20project%3A%20${encodeURIComponent(project.title)}.`;
+
+      document.getElementById("portfolio-modal").classList.add("open");
+      document.body.classList.add("overflow-hidden");
+    }
+
+    /* --------------------------------------------------
+       PDF CATALOG NAVIGATION LOGIC
+       -------------------------------------------------- */
+    function populateCatalogThumbnails() {
+      const container = document.getElementById("catalog-thumbnails");
+      container.innerHTML = "";
+
+      for (let i = 1; i <= totalCatalogPages; i++) {
+        const img = document.createElement("img");
+        img.src = `./assets/doors/door_catalog_page_${i}.webp`;
+        img.className = `catalog-thumb ${i === 1 ? 'active' : ''}`;
+        img.alt = `Thumbnail Page ${i}`;
+        img.id = `catalog-thumb-${i}`;
+        
+        img.addEventListener("click", () => {
+          updateCatalogPage(i);
+        });
+
+        container.appendChild(img);
+      }
+    }
+
+    function updateCatalogPage(pageNum) {
+      currentCatalogPage = pageNum;
+      
+      const img = document.getElementById("catalog-page-img");
+      img.src = `./assets/doors/door_catalog_page_${pageNum}.webp`;
+      img.alt = `Velora Interiors Door Catalog Page ${pageNum}`;
+
+      document.getElementById("catalog-page-num").textContent = `Page ${pageNum} of ${totalCatalogPages}`;
+
+      const waBtn = document.getElementById("catalog-wa-btn");
+      waBtn.href = `https://wa.me/923147440903?text=Hi%20Velora%20Interiors%2C%20I%20am%20interested%20in%20the%20door%20designs%20on%20Page%20${pageNum}%20of%20your%20catalog.`;
+
+      const thumbs = document.querySelectorAll(".catalog-thumb");
+      thumbs.forEach(t => t.classList.remove("active"));
+      
+      const activeThumb = document.getElementById(`catalog-thumb-${pageNum}`);
+      if (activeThumb) {
+        activeThumb.classList.add("active");
+        activeThumb.scrollIntoView({
+          behavior: 'smooth',
+          block: 'nearest',
+          inline: 'center'
+        });
+      }
+    }
+
+    function openCatalogAtPage(pageNum) {
+      updateCatalogPage(pageNum);
+      document.getElementById("catalog-modal").classList.add("open");
+      document.body.classList.add("overflow-hidden");
+    }
+
+    /* --------------------------------------------------
+       INSTAGRAM MARQUEE GENERATOR
+       -------------------------------------------------- */
+    const instaStrip = document.getElementById("insta-marquee-track");
+    
+    // Custom vectors representing boho cream and gold aesthetic
+    const instaDesigns = [
+      { icon: "door", text: "Premium Ash Finish" },
+      { icon: "home", text: "Modern Lounge Walls" },
+      { icon: "layout", text: "UV Kitchen Assembly" },
+      { icon: "sliders", text: "Bespoke Wardrobe" },
+      { icon: "grid", text: "Executive Desks" },
+      { icon: "hammer", text: "Fine Wood Joinery" },
+      { icon: "layers", text: "Oak Door Carving" },
+      { icon: "palette", text: "Boho Cream Aesthetics" }
+    ];
+
+    function populateInstaMarquee() {
+      for (let loop = 0; loop < 2; loop++) {
+        instaDesigns.forEach(design => {
+          const tile = document.createElement("div");
+          tile.className = "insta-tile";
+          tile.innerHTML = `
+            <div class="insta-tile-svg">
+              <svg class="lucide" data-lucide="${design.icon}"></svg>
+            </div>
+            <div class="insta-tile-overlay">
+              <svg class="lucide" data-lucide="instagram"></svg>
+              <span>${design.text}</span>
+            </div>
+          `;
+          
+          tile.addEventListener("click", () => {
+            window.open("https://www.instagram.com/velora.interiors.pk?igsh=MW84Y2NncmN5Nno5Mg==", "_blank");
+          });
+
+          instaStrip.appendChild(tile);
+        });
+      }
+    }
+  </script>
+</body>
+</html>
